@@ -1,0 +1,31 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  padding: 5rem;
+  background: rgb(48, 47, 47);
+}
+.list-group {
+  border: 1px solid gray;
+  width: 50%;
+  border-radius: 5px;
+  background: rgb(95, 93, 93);
+  border-bottom: none;
+}
+.list-group-item {
+  color: #fff;
+  width: 100%;
+  padding: 8px;
+  border-bottom: 1px solid rgb(172, 165, 165);
+  list-style: none;
+  cursor: pointer;
+  font-weight: 500;
+}
+.list-group-item:hover {
+  background: grey;
+}
+.list-group-item:first-child {
+  background: rgb(184, 183, 183);
+}
